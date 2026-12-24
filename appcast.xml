@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>Ve Messenger for Mac</title>
+        <item>
+            <title>0.0.4</title>
+            <pubDate>Thu, 24 Dec 2026 22:09:30 +0530</pubDate>
+            <sparkle:version>20261224.2210</sparkle:version>
+            <sparkle:shortVersionString>0.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:descriptionFormat="plain-text">The first update that installs itself. Nothing else has changed in this version.</description>
+            <enclosure url="https://github.com/veailabs/ve-messenger-releases/releases/download/v0.0.4/Ve-Messenger-0.0.4.zip" length="25908343" type="application/octet-stream" sparkle:edSignature="jv4IDbDTPN8VKPiqGiD1UdYrgkXV7V1YJYgW86Jnf+KBby/7byOg7J6emTM4+IFnjICUC6dgsYwgiKNcBru3DQ==" />
+        </item>
+        <item>
+            <title>0.0.3</title>
+            <pubDate>Thu, 24 Dec 2026 22:09:29 +0530</pubDate>
+            <sparkle:version>20261224.2055</sparkle:version>
+            <sparkle:shortVersionString>0.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:descriptionFormat="plain-text">Ve Messenger now updates itself. It looks for a newer version once a day, or when you choose "Check for Updates…" in the menu.</description>
+            <enclosure url="https://github.com/veailabs/ve-messenger-releases/releases/download/v0.0.3/Ve-Messenger-0.0.3.zip" length="25908328" type="application/octet-stream" sparkle:edSignature="mrhZWN7e1/TN9V3IgU/zXEATA2qU+kFOZt0m46U2lfMVG7ILFhIOLXZhkzW6YMK4OmkUOAHdWasnlzCCrTg9AQ==" />
+        </item>
+    </channel>
+</rss>
