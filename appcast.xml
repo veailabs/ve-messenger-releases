@@ -3,6 +3,18 @@
     <channel>
         <title>Ve Messenger for Mac</title>
         <item>
+            <title>0.0.7</title>
+            <pubDate>Sat, 26 Dec 2026 21:59:59 +0530</pubDate>
+            <sparkle:version>20261226.2200</sparkle:version>
+            <sparkle:shortVersionString>0.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown">- A new window: search always at hand, chips with numbers, a menu with Night Mode and Select, and People, Chats and Mini apps at the bottom.
+- Much faster: with many chats, a new message no longer holds the window still.
+- Notifications also come with the window closed or the Mac locked, while Ve is running. A click opens the message.
+- A chat you read on your phone loses its number here at once.</description>
+            <enclosure url="https://github.com/veailabs/ve-messenger-releases/releases/download/v0.0.7/Ve-Messenger-0.0.7.zip" length="26226147" type="application/octet-stream" sparkle:edSignature="PABKHhU3sFAseccHOnH/y2Hie5i+7aOXsSuwTu7w4iWIl9r7242tQJBP7ZqEey7jLl8TCLDSyq00M7iJJQLLBw==" />
+        </item>
+        <item>
             <title>0.0.6</title>
             <pubDate>Sat, 26 Dec 2026 15:36:15 +0530</pubDate>
             <sparkle:version>20261226.1524</sparkle:version>
