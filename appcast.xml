@@ -3,6 +3,18 @@
     <channel>
         <title>Ve Messenger for Mac</title>
         <item>
+            <title>0.0.6</title>
+            <pubDate>Sat, 26 Dec 2026 15:36:15 +0530</pubDate>
+            <sparkle:version>20261226.1524</sparkle:version>
+            <sparkle:shortVersionString>0.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown">- Messages waiting for the network go out as soon as it is back.
+- A message to Ve that was cut off now says that it is waiting, and goes out by itself.
+- People and groups without a photo show a grey icon.
+- Messages to Ve that are still waiting aren't kept over an update. Ve asks before it restarts.</description>
+            <enclosure url="https://github.com/veailabs/ve-messenger-releases/releases/download/v0.0.6/Ve-Messenger-0.0.6.zip" length="26071518" type="application/octet-stream" sparkle:edSignature="bPRm6qV7wshNyomuEco+EYadywGlXe0GDd3RgaeS2lYJhmdN0dnDN6eKb/3rRm3zZ3vhgpSfZOncke7HrhjiAA==" />
+        </item>
+        <item>
             <title>0.0.5</title>
             <pubDate>Sat, 26 Dec 2026 14:00:31 +0530</pubDate>
             <sparkle:version>20261226.1356</sparkle:version>
