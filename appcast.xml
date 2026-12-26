@@ -3,6 +3,17 @@
     <channel>
         <title>Ve Messenger for Mac</title>
         <item>
+            <title>0.0.5</title>
+            <pubDate>Sat, 26 Dec 2026 14:00:31 +0530</pubDate>
+            <sparkle:version>20261226.1356</sparkle:version>
+            <sparkle:shortVersionString>0.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown">- Ve offers to move itself to your Applications folder.
+- When a new version is ready, you see it below your chats.
+- From now on, words you typed but didn't send are still there after an update.</description>
+            <enclosure url="https://github.com/veailabs/ve-messenger-releases/releases/download/v0.0.5/Ve-Messenger-0.0.5.zip" length="25977895" type="application/octet-stream" sparkle:edSignature="ZIBJOgBRAz04DY5v0KAYKWOguAvG4BhfFBtYgs9zn4iY2RzYnOqa7xoqFBxxBmgj12AjOoiR4y3G8u+A0NguBg==" />
+        </item>
+        <item>
             <title>0.0.4</title>
             <pubDate>Thu, 24 Dec 2026 22:09:30 +0530</pubDate>
             <sparkle:version>20261224.2210</sparkle:version>
