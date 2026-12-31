@@ -3,6 +3,20 @@
     <channel>
         <title>Ve Messenger for Mac</title>
         <item>
+            <title>0.0.9</title>
+            <pubDate>Thu, 31 Dec 2026 13:35:02 +0530</pubDate>
+            <sparkle:version>20261231.0759</sparkle:version>
+            <sparkle:shortVersionString>0.0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown">- Link this Mac by scanning a code once with Ve on your phone. Your private chats then send and receive here again.
+- Messages that were waiting on this Mac go out after you link it.
+- When Ve is too old to go on, it now says so and offers the update.
+- Ve no longer restarts for an update while a file is on its way.
+
+**Your phone needs a new version too:** Android 1229 or newer. iPhones can't link a Mac yet, so private chats on the Mac stay paused for iPhone users until the iPhone update is out.</description>
+            <enclosure url="https://github.com/veailabs/ve-messenger-releases/releases/download/v0.0.9/Ve-Messenger-0.0.9.zip" length="26773790" type="application/octet-stream" sparkle:edSignature="3Qxz0aPijxqFSR5ybn0UwUAblKHDF8IYizfho85uEw+h1NAvpMqht1V8LTzso44N02goaoKnit3IuHc34kAcBg==" />
+        </item>
+        <item>
             <title>0.0.7</title>
             <pubDate>Sat, 26 Dec 2026 21:59:59 +0530</pubDate>
             <sparkle:version>20261226.2200</sparkle:version>
